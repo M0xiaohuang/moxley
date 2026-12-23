@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local reference checkout, not part of this repository.
+/base/minbpe/
